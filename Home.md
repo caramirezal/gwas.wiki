@@ -6,4 +6,6 @@
 
 * [High LD regions](https://github.com/genepi-freiburg/gwas/blob/master/single-pca/high-LD-regions.txt). File containing chromosomal locations with high LD values in order to prune from analysis when doing IBS calculation.
 
+* [Data quality control in genetic case-control association studies](https://www.nature.com/articles/nprot.2010.116). Great protocol about homozygous scores, missingness, sex check, stratification and divergent quality control check for genotyping.
+
 
