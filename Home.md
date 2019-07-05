@@ -8,4 +8,5 @@
 
 * [Data quality control in genetic case-control association studies](https://www.nature.com/articles/nprot.2010.116). Great protocol about homozygous scores, missingness, sex check, stratification and divergent quality control check for genotyping.
 
+* [Minimac3](https://genome.sph.umich.edu/wiki/Minimac3). Missing genotypes imputation using a reference panel.
 
