@@ -17,3 +17,5 @@ export PATH=$PATH:shapeit2/bin
 ## Running shapeit
 shapeit -B shapeit2/example/gwas -M shapeit2/example/genetic_map.txt -O exam --thread 5
 ```
+
+Genetic maps can be downloaded [here](https://www.biostat.wisc.edu/~kbroman/publications/mfdmaps/).
