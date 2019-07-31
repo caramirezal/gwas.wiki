@@ -1,6 +1,9 @@
 # Haplotype imputation
 
-## 1. Getting impute
+
+You may find a tutorial of shapeit2 implementation [here](https://mathgen.stats.ox.ac.uk/genetics_software/shapeit/shapeit.html#gettingstarted).
+
+## 1. Getting shapeit2
 
 Download shapeit from the developers repository [here](http://mathgen.stats.ox.ac.uk/genetics_software/shapeit/shapeit.html).
 
@@ -10,6 +13,8 @@ wget https://mathgen.stats.ox.ac.uk/genetics_software/shapeit/shapeit.v2.r904.gl
 
 Untar the tar file, shapeit executable file es stored in the 'bin/' path. 
 
+
+## 2. Running imputation
 ```
 ## Set the PATH
 export PATH=$PATH:shapeit2/bin
